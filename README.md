@@ -1,4 +1,4 @@
-# Dutch Government API register (developer.overheid.nl)
+# Dutch Government API Register
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dutch Government API register (developer.overheid.nl) is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://apis.developer.overheid.nl
+The Dutch Government API Register, hosted at developer.overheid.nl, provides a centralized catalogue of public APIs offered by various Dutch governmental organisations. It enables developers to discover, explore, and access APIs for services such as statistics, permits, and open data, supporting transparency and digital innovation across the Netherlands.
+
+**Areas:** Government · API · Netherlands · OpenData · Transparency
+
+## Dutch Government API Register on APIs.io
+
+Everything profiled for Dutch Government API Register is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/developer-overheid-nl/](https://apis.io/providers/developer-overheid-nl/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Schema-register API](https://apis.io/apis/developer-overheid-nl/schema-register-api/) — Schema-register API v1 provides access to the Dutch Government API register schema services.
+- [Tools API](https://apis.io/apis/developer-overheid-nl/tools-api/) — Tools API provides utility endpoints for the Dutch Government API register.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Dutch Government API Register Agentic Access](https://apis.io/agentic-access/developer-overheid-nl/developer-overheid-nl-agentic-access/)
+
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [AgendaEvent](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-agenda-event/)
+- [AgendaEventInput](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-agenda-event-input/)
+- [FilterGroup](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-filter-group/)
+- [ModelsKeycloakClientResult](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-models-keycloak-client-result/)
+- [ModelsLintResult](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-models-lint-result/)
+- [OasInput](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-oas-input/)
+- [Organisation summary](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-organisation-summary/)
+- [SchemaDetail](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-schema-detail/)
+- [SchemaPost](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-schema-post/)
+- [SchemaSummary](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-schema-summary/)
+- [UntrustClientInput](https://apis.io/schemas/developer-overheid-nl/developer-overheid-nl-untrust-client-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Developer Overheid Nl Context](https://apis.io/jsonld/developer-overheid-nl/developer-overheid-nl-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Dutch Government API Register API Rules](https://apis.io/rules/developer-overheid-nl/developer-overheid-nl-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Dutch Government API Register Authentication](https://apis.io/security/developer-overheid-nl/developer-overheid-nl-authentication/)
+- [Dutch Government API Register Domain Security](https://apis.io/security/developer-overheid-nl/developer-overheid-nl-domain-security/)
+- [Dutch Government API Register Vulnerability Disclosure](https://apis.io/security/developer-overheid-nl/developer-overheid-nl-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Dutch Government API Register Scopes](https://apis.io/scopes/developer-overheid-nl/developer-overheid-nl-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://apis.developer.overheid.nl)
+- [Documentation](https://apis.developer.overheid.nl/apis/90szfOzDg)
+- [Getting started](https://developer.overheid.nl/kennisbank/leidraad/hergebruik/richtlijn-onboarding)
+- [Security](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd)
+- [Privacy policy](https://developer.overheid.nl/privacy)
+- [GitHub](https://github.com/developer-overheid-nl)
+
+## API Evangelist rating
+
+**Kin Score 53.0** — developing · rubric 0.27.0 · scored 2026-12-10
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 63.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.6 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 10.5 |
+
+**Agent readiness 39.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 36.3** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/developer-overheid-nl/](https://apis.io/providers/developer-overheid-nl/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Dutch Government API Register: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/developer-overheid-nl/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
